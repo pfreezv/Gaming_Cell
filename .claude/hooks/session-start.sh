@@ -18,4 +18,4 @@ else
   echo "[session-start] WARN: No remote origin configurado"
 fi
 
-echo "[session-start] Proyecto PRIMORDIAL listo (Godot 4 — sin dependencias de paquetes)"
+echo "[session-start] Repositorio listo (sin dependencias de paquetes)"
